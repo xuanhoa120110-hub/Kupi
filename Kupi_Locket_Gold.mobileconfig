@@ -3,11 +3,11 @@
 <plist version="1.0">
 <dict>
 	<key>PayloadDisplayName</key>
-	<string>Hùng IOS locket gold</string>
+	<string>Kupi Locket</string>
 	<key>PayloadDescription</key>
 	<string>Xem kĩ hướng dẫn</string>
 	<key>PayloadOrganization</key>
-	<string>Hùng IOS</string>
+	<string>Kupi Locket</string>
 	<key>PayloadIdentifier</key>
 	<string>com.dalymmo.locketlam.free.dns.v2</string>
 	<key>PayloadScope</key>
@@ -117,11 +117,11 @@
 				</array>
 			</dict>
 			<key>PayloadDescription</key>
-			<string>đồ free hạn chế thắc mắc</string>
+			<string>thắc mắc ib kupi</string>
 			<key>PayloadDisplayName</key>
-			<string>locket free đem bán làm chó</string>
+			<string>locket free của kupi</string>
 			<key>PayloadOrganization</key>
-			<string>Hùng IOS</string>
+			<string>Kupi Locket</string>
 			<key>PayloadIdentifier</key>
 			<string>com.lamdev.dnsSettings.managed.v2</string>
 			<key>PayloadType</key>
